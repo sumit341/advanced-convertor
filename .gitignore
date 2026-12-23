@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Node
+node_modules/
+.next/
+dist/
+build/
+
+# Rust / Tauri
+target/
+src-tauri/target/
+
+# Flutter
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+
+# Local configuration
+.env
+.env.*
+!.env.example
+
+# User files and temporary data
+uploads/
+outputs/
+temp/
+tmp/
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
+# Local databases and runtime data
+data/
+*.db
+*.sqlite
+*.sqlite3
+
+# Local backups and temporary validation files
+backups/
+.tmp_pdf_docx_test/
+
+# Runtime logs
+
+# Editor and timestamped backup files
+*.bak
+*.backup-*
+*.security-backup-*
+*.pre-format-*
+*.phase7b-*
