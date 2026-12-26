@@ -126,7 +126,7 @@ def test_registry_snapshot_is_serializable():
     snapshot = registry.get_snapshot()
 
     assert snapshot["format_count"] == len(registry.list_formats())
-    assert snapshot["route_count"] == 64
+    assert snapshot["route_count"] == 65
     assert len(snapshot["categories"]) == 8
     assert len(snapshot["engines"]) == 11
 

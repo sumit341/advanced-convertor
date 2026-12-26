@@ -1,0 +1,791 @@
+﻿
+========== DATE AND PROJECT ==========
+Date: 2026-12-26T12:27:33.0747973+05:30
+Path: E:\Advanced-Converter
+Python: E:\Advanced-Converter\.venv\Scripts\python.exe
+Python exists: True
+
+========== GIT BRANCH AND COMMIT ==========
+## main...origin/main
+ M backend/app/services/media_pdf.py
+ M backend/requirements-lock.txt
+ M backend/tests/test_conversion_capabilities_api.py
+ M backend/tests/test_conversion_registry.py
+?? ADVANCED_PDF_IMPLEMENTATION_CONTEXT.txt
+?? ADVANCED_PDF_MASTER_AUDIT.txt
+?? apply_phase10a_image_patch.py
+?? apply_step9e_patch.py
+?? apply_step9f_patch.py
+?? apply_step9g_patch.py
+?? fix_phase10a_tiff.py
+?? fix_step9g_ruff.py
+?? recover_phase10a_image.py
+
+========== GIT HEAD ==========
+25ab0f1271da2ec00bf2b8b513b439e13f88bf03
+Initial Advanced Converter project
+2026-12-23 15:26:22 +0530
+
+========== GIT ORIGIN ==========
+https://github.com/sumit341/advanced-convertor.git
+
+========== CHANGED AND UNTRACKED FILES ==========
+ M backend/app/services/media_pdf.py
+ M backend/requirements-lock.txt
+ M backend/tests/test_conversion_capabilities_api.py
+ M backend/tests/test_conversion_registry.py
+?? ADVANCED_PDF_IMPLEMENTATION_CONTEXT.txt
+?? ADVANCED_PDF_MASTER_AUDIT.txt
+?? apply_phase10a_image_patch.py
+?? apply_step9e_patch.py
+?? apply_step9f_patch.py
+?? apply_step9g_patch.py
+?? fix_phase10a_tiff.py
+?? fix_step9g_ruff.py
+?? recover_phase10a_image.py
+
+========== SOURCE FILE INVENTORY ==========
+ADVANCED_PDF_IMPLEMENTATION_CONTEXT.txt | 167292 bytes
+ADVANCED_PDF_MASTER_AUDIT.txt | 19324 bytes
+alembic.ini | 5024 bytes
+apply_phase10a_image_patch.py | 33956 bytes
+apply_step9e_patch.py | 6436 bytes
+apply_step9f_patch.py | 9260 bytes
+apply_step9g_patch.py | 15302 bytes
+fix_phase10a_tiff.py | 1995 bytes
+fix_step9g_ruff.py | 580 bytes
+pyproject.toml | 205 bytes
+README.md | 394 bytes
+recover_phase10a_image.py | 2911 bytes
+apps\web\AGENTS.md | 1028 bytes
+apps\web\package-lock.json | 235920 bytes
+apps\web\package.json | 565 bytes
+apps\web\README.md | 1450 bytes
+apps\web\tsconfig.json | 670 bytes
+apps\web\.next\app-path-routes-manifest.json | 858 bytes
+apps\web\.next\build-manifest.json | 1321 bytes
+apps\web\.next\export-marker.json | 111 bytes
+apps\web\.next\fallback-build-manifest.json | 366 bytes
+apps\web\.next\images-manifest.json | 1193 bytes
+apps\web\.next\next-minimal-server.js.nft.json | 9778 bytes
+apps\web\.next\next-server.js.nft.json | 77934 bytes
+apps\web\.next\package.json | 20 bytes
+apps\web\.next\prerender-manifest.json | 5111 bytes
+apps\web\.next\required-server-files.json | 10934 bytes
+apps\web\.next\routes-manifest.json | 4144 bytes
+apps\web\.next\dev\build-manifest.json | 2424 bytes
+apps\web\.next\dev\fallback-build-manifest.json | 336 bytes
+apps\web\.next\dev\package.json | 20 bytes
+apps\web\.next\dev\prerender-manifest.json | 81 bytes
+apps\web\.next\dev\routes-manifest.json | 308 bytes
+apps\web\.next\dev\cache\next-devtools-config.json | 2 bytes
+apps\web\.next\dev\server\app-paths-manifest.json | 818 bytes
+apps\web\.next\dev\server\middleware-manifest.json | 83 bytes
+apps\web\.next\dev\server\next-font-manifest.json | 259 bytes
+apps\web\.next\dev\server\pages-manifest.json | 2 bytes
+apps\web\.next\dev\server\preview-props.json | 250 bytes
+apps\web\.next\dev\server\server-reference-manifest.json | 97 bytes
+apps\web\.next\dev\server\app\api\conversion-capabilities\route\app-paths-manifest.json | 86 bytes
+apps\web\.next\dev\server\app\api\conversion-capabilities\route\build-manifest.json | 255 bytes
+apps\web\.next\dev\server\app\api\conversion-capabilities\route\server-reference-manifest.json | 30 bytes
+apps\web\.next\dev\server\app\api\jobs\route\app-paths-manifest.json | 48 bytes
+apps\web\.next\dev\server\app\api\jobs\route\build-manifest.json | 255 bytes
+apps\web\.next\dev\server\app\api\jobs\route\server-reference-manifest.json | 30 bytes
+apps\web\.next\dev\server\app\api\jobs\[jobId]\download\route\app-paths-manifest.json | 82 bytes
+apps\web\.next\dev\server\app\api\jobs\[jobId]\download\route\build-manifest.json | 255 bytes
+apps\web\.next\dev\server\app\api\jobs\[jobId]\download\route\server-reference-manifest.json | 30 bytes
+apps\web\.next\dev\server\app\api\jobs\[jobId]\process\route\app-paths-manifest.json | 80 bytes
+apps\web\.next\dev\server\app\api\jobs\[jobId]\process\route\build-manifest.json | 255 bytes
+apps\web\.next\dev\server\app\api\jobs\[jobId]\process\route\server-reference-manifest.json | 30 bytes
+apps\web\.next\dev\server\app\api\jobs\[jobId]\route\app-paths-manifest.json | 64 bytes
+apps\web\.next\dev\server\app\api\jobs\[jobId]\route\build-manifest.json | 255 bytes
+apps\web\.next\dev\server\app\api\jobs\[jobId]\route\server-reference-manifest.json | 30 bytes
+apps\web\.next\dev\server\app\api\pdf-tools\merge\route\app-paths-manifest.json | 70 bytes
+apps\web\.next\dev\server\app\api\pdf-tools\merge\route\build-manifest.json | 255 bytes
+apps\web\.next\dev\server\app\api\pdf-tools\merge\route\server-reference-manifest.json | 30 bytes
+apps\web\.next\dev\server\app\api\pdf-tools\split\every-page\route\app-paths-manifest.json | 92 bytes
+apps\web\.next\dev\server\app\api\pdf-tools\split\every-page\route\build-manifest.json | 255 bytes
+apps\web\.next\dev\server\app\api\pdf-tools\split\every-page\route\server-reference-manifest.json | 30 bytes
+apps\web\.next\dev\server\app\api\pdf-tools\split\extract\route\app-paths-manifest.json | 86 bytes
+apps\web\.next\dev\server\app\api\pdf-tools\split\extract\route\build-manifest.json | 255 bytes
+apps\web\.next\dev\server\app\api\pdf-tools\split\extract\route\server-reference-manifest.json | 30 bytes
+apps\web\.next\dev\server\app\api\pdf-tools\split\ranges\route\app-paths-manifest.json | 84 bytes
+apps\web\.next\dev\server\app\api\pdf-tools\split\ranges\route\build-manifest.json | 255 bytes
+apps\web\.next\dev\server\app\api\pdf-tools\split\ranges\route\server-reference-manifest.json | 30 bytes
+apps\web\.next\dev\server\app\api\system-status\route\app-paths-manifest.json | 66 bytes
+apps\web\.next\dev\server\app\api\system-status\route\build-manifest.json | 255 bytes
+apps\web\.next\dev\server\app\api\system-status\route\server-reference-manifest.json | 30 bytes
+apps\web\.next\dev\server\app\api\uploads\route\app-paths-manifest.json | 54 bytes
+apps\web\.next\dev\server\app\api\uploads\route\build-manifest.json | 255 bytes
+apps\web\.next\dev\server\app\api\uploads\route\server-reference-manifest.json | 30 bytes
+apps\web\.next\dev\server\app\page\app-paths-manifest.json | 28 bytes
+apps\web\.next\dev\server\app\page\build-manifest.json | 2306 bytes
+apps\web\.next\dev\server\app\page\next-font-manifest.json | 259 bytes
+apps\web\.next\dev\server\app\page\react-loadable-manifest.json | 2 bytes
+apps\web\.next\dev\server\app\page\server-reference-manifest.json | 30 bytes
+apps\web\.next\dev\server\pages\_app\build-manifest.json | 1182 bytes
+apps\web\.next\dev\server\pages\_app\client-build-manifest.json | 54 bytes
+apps\web\.next\dev\server\pages\_app\next-font-manifest.json | 94 bytes
+apps\web\.next\dev\server\pages\_app\pages-manifest.json | 30 bytes
+apps\web\.next\dev\server\pages\_app\react-loadable-manifest.json | 2 bytes
+apps\web\.next\dev\server\pages\_document\next-font-manifest.json | 94 bytes
+apps\web\.next\dev\server\pages\_document\pages-manifest.json | 40 bytes
+apps\web\.next\dev\server\pages\_document\react-loadable-manifest.json | 2 bytes
+apps\web\.next\dev\server\pages\_error\build-manifest.json | 1126 bytes
+apps\web\.next\dev\server\pages\_error\client-build-manifest.json | 58 bytes
+apps\web\.next\dev\server\pages\_error\next-font-manifest.json | 94 bytes
+apps\web\.next\dev\server\pages\_error\pages-manifest.json | 34 bytes
+apps\web\.next\dev\server\pages\_error\react-loadable-manifest.json | 2 bytes
+apps\web\.next\diagnostics\build-diagnostics.json | 93 bytes
+apps\web\.next\diagnostics\framework.json | 37 bytes
+apps\web\.next\diagnostics\route-bundle-stats.json | 748 bytes
+apps\web\.next\server\app-paths-manifest.json | 1046 bytes
+apps\web\.next\server\functions-config-manifest.json | 378 bytes
+apps\web\.next\server\middleware-manifest.json | 83 bytes
+apps\web\.next\server\next-font-manifest.json | 434 bytes
+apps\web\.next\server\pages-manifest.json | 58 bytes
+apps\web\.next\server\prefetch-hints.json | 516 bytes
+apps\web\.next\server\preview-props.json | 250 bytes
+apps\web\.next\server\server-reference-manifest.json | 97 bytes
+apps\web\.next\server\app\page.js.nft.json | 13030 bytes
+apps\web\.next\server\app\api\conversion-capabilities\route.js.nft.json | 12647 bytes
+apps\web\.next\server\app\api\conversion-capabilities\route\app-paths-manifest.json | 86 bytes
+apps\web\.next\server\app\api\conversion-capabilities\route\build-manifest.json | 255 bytes
+apps\web\.next\server\app\api\conversion-capabilities\route\server-reference-manifest.json | 30 bytes
+apps\web\.next\server\app\api\jobs\route.js.nft.json | 12638 bytes
+apps\web\.next\server\app\api\jobs\route\app-paths-manifest.json | 48 bytes
+apps\web\.next\server\app\api\jobs\route\build-manifest.json | 255 bytes
+apps\web\.next\server\app\api\jobs\route\server-reference-manifest.json | 30 bytes
+apps\web\.next\server\app\api\jobs\[jobId]\route.js.nft.json | 12976 bytes
+apps\web\.next\server\app\api\jobs\[jobId]\download\route.js.nft.json | 13305 bytes
+apps\web\.next\server\app\api\jobs\[jobId]\download\route\app-paths-manifest.json | 82 bytes
+apps\web\.next\server\app\api\jobs\[jobId]\download\route\build-manifest.json | 255 bytes
+apps\web\.next\server\app\api\jobs\[jobId]\download\route\server-reference-manifest.json | 30 bytes
+apps\web\.next\server\app\api\jobs\[jobId]\process\route.js.nft.json | 13304 bytes
+apps\web\.next\server\app\api\jobs\[jobId]\process\route\app-paths-manifest.json | 80 bytes
+apps\web\.next\server\app\api\jobs\[jobId]\process\route\build-manifest.json | 255 bytes
+apps\web\.next\server\app\api\jobs\[jobId]\process\route\server-reference-manifest.json | 30 bytes
+apps\web\.next\server\app\api\jobs\[jobId]\route\app-paths-manifest.json | 64 bytes
+apps\web\.next\server\app\api\jobs\[jobId]\route\build-manifest.json | 255 bytes
+apps\web\.next\server\app\api\jobs\[jobId]\route\server-reference-manifest.json | 30 bytes
+apps\web\.next\server\app\api\pdf-tools\compress\route.js.nft.json | 12982 bytes
+apps\web\.next\server\app\api\pdf-tools\compress\route\app-paths-manifest.json | 76 bytes
+apps\web\.next\server\app\api\pdf-tools\compress\route\build-manifest.json | 255 bytes
+apps\web\.next\server\app\api\pdf-tools\compress\route\server-reference-manifest.json | 30 bytes
+apps\web\.next\server\app\api\pdf-tools\merge\route.js.nft.json | 12979 bytes
+apps\web\.next\server\app\api\pdf-tools\merge\route\app-paths-manifest.json | 70 bytes
+apps\web\.next\server\app\api\pdf-tools\merge\route\build-manifest.json | 255 bytes
+apps\web\.next\server\app\api\pdf-tools\merge\route\server-reference-manifest.json | 30 bytes
+apps\web\.next\server\app\api\pdf-tools\split\every-page\route.js.nft.json | 13310 bytes
+apps\web\.next\server\app\api\pdf-tools\split\every-page\route\app-paths-manifest.json | 92 bytes
+apps\web\.next\server\app\api\pdf-tools\split\every-page\route\build-manifest.json | 255 bytes
+apps\web\.next\server\app\api\pdf-tools\split\every-page\route\server-reference-manifest.json | 30 bytes
+apps\web\.next\server\app\api\pdf-tools\split\extract\route.js.nft.json | 13307 bytes
+apps\web\.next\server\app\api\pdf-tools\split\extract\route\app-paths-manifest.json | 86 bytes
+apps\web\.next\server\app\api\pdf-tools\split\extract\route\build-manifest.json | 255 bytes
+apps\web\.next\server\app\api\pdf-tools\split\extract\route\server-reference-manifest.json | 30 bytes
+apps\web\.next\server\app\api\pdf-tools\split\ranges\route.js.nft.json | 13306 bytes
+apps\web\.next\server\app\api\pdf-tools\split\ranges\route\app-paths-manifest.json | 84 bytes
+apps\web\.next\server\app\api\pdf-tools\split\ranges\route\build-manifest.json | 255 bytes
+apps\web\.next\server\app\api\pdf-tools\split\ranges\route\server-reference-manifest.json | 30 bytes
+apps\web\.next\server\app\api\system-status\route.js.nft.json | 12550 bytes
+apps\web\.next\server\app\api\system-status\route\app-paths-manifest.json | 66 bytes
+apps\web\.next\server\app\api\system-status\route\build-manifest.json | 255 bytes
+apps\web\.next\server\app\api\system-status\route\server-reference-manifest.json | 30 bytes
+apps\web\.next\server\app\api\uploads\route.js.nft.json | 12641 bytes
+apps\web\.next\server\app\api\uploads\route\app-paths-manifest.json | 54 bytes
+apps\web\.next\server\app\api\uploads\route\build-manifest.json | 255 bytes
+apps\web\.next\server\app\api\uploads\route\server-reference-manifest.json | 30 bytes
+apps\web\.next\server\app\favicon.ico\route.js.nft.json | 12145 bytes
+apps\web\.next\server\app\favicon.ico\route\app-paths-manifest.json | 54 bytes
+apps\web\.next\server\app\favicon.ico\route\build-manifest.json | 255 bytes
+apps\web\.next\server\app\page\app-paths-manifest.json | 28 bytes
+apps\web\.next\server\app\page\build-manifest.json | 619 bytes
+apps\web\.next\server\app\page\next-font-manifest.json | 259 bytes
+apps\web\.next\server\app\page\react-loadable-manifest.json | 2 bytes
+apps\web\.next\server\app\page\server-reference-manifest.json | 30 bytes
+apps\web\.next\server\app\_global-error\page.js.nft.json | 12794 bytes
+apps\web\.next\server\app\_global-error\page\app-paths-manifest.json | 56 bytes
+apps\web\.next\server\app\_global-error\page\build-manifest.json | 633 bytes
+apps\web\.next\server\app\_global-error\page\next-font-manifest.json | 94 bytes
+apps\web\.next\server\app\_global-error\page\react-loadable-manifest.json | 2 bytes
+apps\web\.next\server\app\_global-error\page\server-reference-manifest.json | 30 bytes
+apps\web\.next\server\app\_not-found\page.js.nft.json | 13212 bytes
+apps\web\.next\server\app\_not-found\page\app-paths-manifest.json | 50 bytes
+apps\web\.next\server\app\_not-found\page\build-manifest.json | 630 bytes
+apps\web\.next\server\app\_not-found\page\next-font-manifest.json | 270 bytes
+apps\web\.next\server\app\_not-found\page\react-loadable-manifest.json | 2 bytes
+apps\web\.next\server\app\_not-found\page\server-reference-manifest.json | 30 bytes
+backend\requirements-lock.txt | 654 bytes
+backend\requirements.txt | 247 bytes
+backend\alembic\env.py | 1792 bytes
+backend\alembic\versions\3b9fdde8e3a7_create_conversion_job_and_file_asset_.py | 4191 bytes
+backend\alembic\versions\9d4a7c2e6b11_add_worker_lease_recovery.py | 2114 bytes
+backend\app\config.py | 1599 bytes
+backend\app\main.py | 1731 bytes
+backend\app\__init__.py | 53 bytes
+backend\app\api\__init__.py | 18 bytes
+backend\app\api\routes\conversions.py | 451 bytes
+backend\app\api\routes\health.py | 1118 bytes
+backend\app\api\routes\jobs.py | 5696 bytes
+backend\app\api\routes\pdf_tools.py | 15237 bytes
+backend\app\api\routes\uploads.py | 1780 bytes
+backend\app\api\routes\__init__.py | 24 bytes
+backend\app\db\base.py | 155 bytes
+backend\app\db\session.py | 1840 bytes
+backend\app\db\__init__.py | 43 bytes
+backend\app\middleware\request_size.py | 4736 bytes
+backend\app\models\conversion_job.py | 3031 bytes
+backend\app\models\file_asset.py | 1952 bytes
+backend\app\models\__init__.py | 170 bytes
+backend\app\services\conversion_registry.py | 9374 bytes
+backend\app\services\conversion_worker.py | 16938 bytes
+backend\app\services\media_docx.py | 12792 bytes
+backend\app\services\media_excel.py | 14777 bytes
+backend\app\services\media_ffmpeg.py | 8312 bytes
+backend\app\services\media_image.py | 8136 bytes
+backend\app\services\media_libreoffice.py | 15058 bytes
+backend\app\services\media_pdf.py | 12172 bytes
+backend\app\services\media_pdf_compress.py | 6173 bytes
+backend\app\services\media_pdf_merge.py | 6903 bytes
+backend\app\services\media_pdf_split.py | 14691 bytes
+backend\app\services\media_pptx.py | 4144 bytes
+backend\app\services\storage.py | 5401 bytes
+backend\app\services\upload.py | 8584 bytes
+backend\app\services\worker_lease.py | 1910 bytes
+backend\app\services\__init__.py | 28 bytes
+backend\tests\test_app_lifespan_recovery.py | 3582 bytes
+backend\tests\test_conversion_capabilities_api.py | 1953 bytes
+backend\tests\test_conversion_registry.py | 4247 bytes
+backend\tests\test_conversion_worker.py | 14408 bytes
+backend\tests\test_database.py | 669 bytes
+backend\tests\test_docx_conversion.py | 16504 bytes
+backend\tests\test_excel_conversion_api.py | 6908 bytes
+backend\tests\test_excel_worker.py | 5680 bytes
+backend\tests\test_health.py | 831 bytes
+backend\tests\test_health_database.py | 2068 bytes
+backend\tests\test_image_conversion_worker.py | 4847 bytes
+backend\tests\test_jobs_api.py | 8054 bytes
+backend\tests\test_libreoffice_conversion.py | 9376 bytes
+backend\tests\test_media_excel.py | 11462 bytes
+backend\tests\test_media_ffmpeg.py | 5288 bytes
+backend\tests\test_media_image.py | 3486 bytes
+backend\tests\test_media_pptx.py | 3768 bytes
+backend\tests\test_models.py | 3059 bytes
+backend\tests\test_pdf_compress.py | 3301 bytes
+backend\tests\test_pdf_conversion.py | 12642 bytes
+backend\tests\test_pdf_merge.py | 4351 bytes
+backend\tests\test_pdf_merge_api.py | 5322 bytes
+backend\tests\test_pdf_split.py | 10156 bytes
+backend\tests\test_pdf_split_api.py | 6228 bytes
+backend\tests\test_pptx_conversion_api.py | 6284 bytes
+backend\tests\test_request_size_limit.py | 4721 bytes
+backend\tests\test_sqlite_foreign_keys.py | 2044 bytes
+backend\tests\test_storage.py | 4075 bytes
+backend\tests\test_upload.py | 7222 bytes
+backend\tests\test_upload_api.py | 13939 bytes
+backend\tests\test_wav_to_mp3_e2e.py | 5270 bytes
+backend\tests\test_worker_lease_recovery.py | 4353 bytes
+backups\phaseD_active_count_patch.py | 3121 bytes
+backups\phaseD_dashboard_history_data_patch.py | 4234 bytes
+backups\phaseD_history_ui_patch.py | 9043 bytes
+backups\phaseD_multi_upload_patch.py | 6922 bytes
+backups\capabilities_test_pptx_20261222_165217\test_conversion_capabilities_api.py | 1821 bytes
+backups\capabilities_test_update_20261222_150932\test_conversion_capabilities_api.py | 1682 bytes
+backups\docx_pdf_capability_cleanup_20261222_151130\media_libreoffice.py | 8832 bytes
+backups\docx_pdf_capability_cleanup_20261222_151130\test_conversion_capabilities_api.py | 1678 bytes
+backups\docx_pdf_ruff_format_20261222_151252\test_conversion_capabilities_api.py | 1692 bytes
+backups\excel_adapter_text_fix_20261222_153129\media_excel.py | 14234 bytes
+backups\excel_api_fixture_fix_20261222_161203\test_excel_conversion_api.py | 6725 bytes
+backups\excel_mime_fix_20261222_154720\conversion_worker.py | 16581 bytes
+backups\excel_phase1_20261222_152345\conversion_registry.py | 9307 bytes
+backups\excel_phase1_20261222_152345\conversion_worker.py | 15807 bytes
+backups\excel_phase1_20261222_152345\requirements-lock.txt | 614 bytes
+backups\excel_phase1_20261222_152345\requirements.txt | 247 bytes
+backups\excel_phase1_20261222_152345\upload.py | 7147 bytes
+backups\excel_phase2b_20261222_152932\backend\requirements-lock.txt | 614 bytes
+backups\excel_phase2b_20261222_152932\backend\requirements.txt | 247 bytes
+backups\excel_phase2b_20261222_152932\backend\app\services\conversion_registry.py | 9307 bytes
+backups\excel_phase2b_20261222_152932\backend\app\services\conversion_worker.py | 15807 bytes
+backups\excel_phase2b_20261222_152932\backend\app\services\upload.py | 7147 bytes
+backups\excel_phase2b_20261222_152932\backend\tests\test_conversion_capabilities_api.py | 1766 bytes
+backups\excel_phase2b_20261222_152932\backend\tests\test_conversion_registry.py | 3982 bytes
+backups\excel_phase2b_20261222_152932\backend\tests\test_conversion_worker.py | 14408 bytes
+backups\excel_phase2b_20261222_152932\backend\tests\test_upload.py | 7222 bytes
+backups\excel_result_compat_20261222_154008\media_excel.py | 14613 bytes
+backups\excel_security_patch_20261222_153518\media_excel.py | 14536 bytes
+backups\excel_security_patch_20261222_153518\test_media_excel.py | 5872 bytes
+backups\excel_tests_ruff_fix_20261222_153432\test_media_excel.py | 5873 bytes
+backups\excel_upload_api_fix_20261222_160913\test_upload_api.py | 13848 bytes
+backups\excel_upload_api_tests_20261222_160830\test_upload_api.py | 9800 bytes
+backups\excel_upload_validation_20261222_154936\upload.py | 7147 bytes
+backups\excel_worker_registry_20261222_154409\conversion_registry.py | 9307 bytes
+backups\excel_worker_registry_20261222_154409\conversion_worker.py | 15807 bytes
+backups\excel_worker_registry_20261222_154409\test_conversion_capabilities_api.py | 1766 bytes
+backups\excel_worker_registry_20261222_154409\test_conversion_registry.py | 3982 bytes
+backups\excel_worker_registry_20261222_154554\conversion_registry.py | 9307 bytes
+backups\excel_worker_registry_20261222_154554\conversion_worker.py | 15889 bytes
+backups\excel_zip_tests_20261222_153732\test_media_excel.py | 6967 bytes
+backups\libreoffice_adapter_fix_20261222_143912\media_libreoffice.py | 8119 bytes
+backups\libreoffice_api_e2e_20261222_151638\test_libreoffice_conversion.py | 4912 bytes
+backups\libreoffice_diagnostics_20261222_144817\media_libreoffice.py | 8590 bytes
+backups\libreoffice_import_repair_20261222_151750\test_libreoffice_conversion.py | 9103 bytes
+backups\libreoffice_integration_20261222_144203\conversion_registry.py | 7812 bytes
+backups\libreoffice_integration_20261222_144203\conversion_worker.py | 14360 bytes
+backups\libreoffice_integration_20261222_144203\test_conversion_registry.py | 3536 bytes
+backups\libreoffice_integration_20261222_144314\conversion_registry.py | 7812 bytes
+backups\libreoffice_integration_20261222_144314\conversion_worker.py | 14360 bytes
+backups\libreoffice_integration_20261222_144314\test_conversion_registry.py | 3536 bytes
+backups\libreoffice_integration_corrected_20261222_144631\conversion_registry.py | 7812 bytes
+backups\libreoffice_integration_corrected_20261222_144631\conversion_worker.py | 14360 bytes
+backups\libreoffice_integration_corrected_20261222_144631\test_conversion_registry.py | 3536 bytes
+backups\libreoffice_phase1_20261222_143726\conversion_registry.py | 7812 bytes
+backups\libreoffice_phase1_20261222_143726\conversion_worker.py | 14360 bytes
+backups\libreoffice_test_path_fix_20261222_150541\test_libreoffice_conversion.py | 4904 bytes
+backups\phase-7a-pdf-merge\main.py | 1615 bytes
+backups\phase-7a-pdf-merge\request_size.py | 4579 bytes
+backups\phase-7a-pdf-merge\test_pdf_merge.py | 4352 bytes
+backups\phase-7a-pdf-merge\test_pdf_merge_api.py | 5323 bytes
+backups\phase-7c-20261223-134958\backend\app\api\routes\pdf_tools.py | 13094 bytes
+backups\phase-7c-20261223-134958\backend\app\middleware\request_size.py | 4736 bytes
+backups\phase10a_image_engine_20261222_130343\backend\requirements-lock.txt | 599 bytes
+backups\phase10a_image_engine_20261222_130343\backend\requirements.txt | 185 bytes
+backups\phase10a_image_engine_20261222_130343\backend\app\services\conversion_registry.py | 6968 bytes
+backups\phase10a_image_engine_20261222_130343\backend\app\services\conversion_worker.py | 12173 bytes
+backups\phase10a_image_engine_20261222_130737\backend__app__services__conversion_registry.py | 6968 bytes
+backups\phase10a_image_engine_20261222_130737\backend__app__services__conversion_worker.py | 12173 bytes
+backups\phase10a_image_engine_20261222_130737\backend__tests__test_conversion_capabilities_api.py | 1169 bytes
+backups\phase10a_image_engine_20261222_130737\backend__tests__test_conversion_registry.py | 2812 bytes
+backups\phase10a_recovery_bom_20261222_131043\recover_phase10a_image.py | 2910 bytes
+backups\phase10a_tiff_fix_20261222_130904\backend__app__services__conversion_worker.py | 13011 bytes
+backups\phase10a_tiff_fix_20261222_130904\backend__app__services__media_image.py | 7542 bytes
+backups\phase10a_tiff_fix_20261222_130904\backend__tests__test_image_conversion_worker.py | 4848 bytes
+backups\phase10a_tiff_fix_20261222_130904\backend__tests__test_media_image.py | 3487 bytes
+backups\phase10b_pdf_engine_20261222_133458\backend\requirements-lock.txt | 602 bytes
+backups\phase10b_pdf_engine_20261222_133458\backend\requirements.txt | 207 bytes
+backups\phase10b_pdf_engine_20261222_133458\backend\app\services\conversion_registry.py | 7470 bytes
+backups\phase10b_pdf_engine_20261222_133458\backend\app\services\conversion_worker.py | 13011 bytes
+backups\phase10b_pdf_engine_20261222_133458\backend\app\services\upload.py | 6849 bytes
+backups\phase10b_pdf_tests_20261222_134828\backend\tests\test_conversion_capabilities_api.py | 1559 bytes
+backups\phase10b_pdf_tests_20261222_134828\backend\tests\test_conversion_registry.py | 2990 bytes
+backups\phase10b_pdf_text_20261222_133305\backend\requirements-lock.txt | 602 bytes
+backups\phase10b_pdf_text_20261222_133305\backend\requirements.txt | 207 bytes
+backups\phase10b_pdf_text_20261222_133305\backend\app\services\conversion_registry.py | 7470 bytes
+backups\phase10b_pdf_text_20261222_133305\backend\app\services\conversion_worker.py | 13011 bytes
+backups\phase10b_pdf_text_20261222_133305\backend\app\services\upload.py | 6849 bytes
+backups\phase10b_regression_fix_20261222_135204\test_pdf_conversion.py | 12212 bytes
+backups\phase10b_regression_fix_20261222_135204\test_upload.py | 7208 bytes
+backups\phase11a_docx_20261222_135708\conversion_registry.py | 7595 bytes
+backups\phase11a_docx_20261222_135708\conversion_worker.py | 13518 bytes
+backups\phase11a_docx_20261222_135708\requirements-lock.txt | 583 bytes
+backups\phase11a_docx_20261222_135708\requirements.txt | 223 bytes
+backups\phase11a_docx_20261222_135708\test_conversion_capabilities_api.py | 1575 bytes
+backups\phase11a_docx_20261222_135708\test_conversion_registry.py | 3211 bytes
+backups\phase11a_docx_20261222_135708\upload.py | 6839 bytes
+backups\phase11a_ruff_fix_20261222_135947\conversion_worker.py | 13983 bytes
+backups\phase11a_ruff_fix_20261222_135947\media_docx.py | 8731 bytes
+backups\phase11a_ruff_fix_20261222_135947\test_docx_conversion.py | 11123 bytes
+backups\phase11a_ruff_fix_20261222_135947\upload.py | 7147 bytes
+backups\phase11b_final_test_fix_20261222_140516\test_conversion_capabilities_api.py | 1665 bytes
+backups\phase11b_final_test_fix_20261222_140516\test_docx_conversion.py | 16111 bytes
+backups\phase11b_ruff_fix_20261222_140658\test_docx_conversion.py | 16455 bytes
+backups\phase11b_test_corrections_20261222_140308\test_conversion_capabilities_api.py | 1669 bytes
+backups\phase11b_test_corrections_20261222_140308\test_docx_conversion.py | 15993 bytes
+backups\phase11b_test_fix_v2_20261222_140351\test_conversion_capabilities_api.py | 1669 bytes
+backups\phase11b_test_fix_v2_20261222_140351\test_docx_conversion.py | 15993 bytes
+backups\phase11b_txt_to_docx_20261222_140212\conversion_registry.py | 7739 bytes
+backups\phase11b_txt_to_docx_20261222_140212\conversion_worker.py | 14102 bytes
+backups\phase11b_txt_to_docx_20261222_140212\media_docx.py | 8768 bytes
+backups\phase11b_txt_to_docx_20261222_140212\test_conversion_registry.py | 3323 bytes
+backups\phase11b_txt_to_docx_20261222_140212\test_docx_conversion.py | 11091 bytes
+backups\phase1d_pptx_20261222_163115\conversion_registry.py | 9506 bytes
+backups\phase1d_pptx_20261222_163115\conversion_worker.py | 16681 bytes
+backups\phase1d_pptx_20261222_163115\media_libreoffice.py | 8552 bytes
+backups\phase1d_pptx_20261222_163115\upload.py | 8270 bytes
+backups\phase1d_registry_test_20261222_164128\test_conversion_registry.py | 3982 bytes
+backups\phase3_step9e_prepatch_20261221_140616\config.py | 968 bytes
+backups\phase3_step9e_prepatch_20261221_140616\media_ffmpeg.py | 7849 bytes
+backups\phase3_step9e_prepatch_20261221_140616\test_media_ffmpeg.py | 2974 bytes
+backups\phase6d_patch2_prepatch_20261221_135409\main.py | 891 bytes
+backups\phaseD_active_count_prepatch_20261219_144139\jobs.py | 5477 bytes
+backups\phaseD_active_count_prepatch_20261219_144139\test_jobs_api.py | 7985 bytes
+backups\phaseD_dashboard_prepatch_20261219_143905\jobs.py | 5477 bytes
+backups\phaseD_history_patch_20261219_143741\jobs.py | 4510 bytes
+backups\phaseD_history_patch_20261219_143741\test_jobs_api.py | 5944 bytes
+backups\phaseD_history_prepatch_20261219_143653\jobs.py | 4510 bytes
+backups\pptx_test_ruff_20261222_165541\test_pptx_conversion_api.py | 6285 bytes
+backups\step4e_20261219_110533\health.py | 362 bytes
+backups\step4f_fix_20261219_122525\conversion_job.py | 2127 bytes
+backups\step4f_fix_20261219_122525\file_asset.py | 1842 bytes
+backups\step4f_fix_20261219_122525\test_models.py | 3068 bytes
+backups\step4g5_20261219_122925\3b9fdde8e3a7_create_conversion_job_and_file_asset_.py | 3731 bytes
+backups\step4g5_20261219_122925\session.py | 1311 bytes
+backups\step4g_config_20261219_122741\alembic.ini | 5016 bytes
+backups\step4g_config_20261219_122741\env.py | 2103 bytes
+backups\step4g_fix_20261219_122810\alembic.ini | 5027 bytes
+backups\step4g_fix_20261219_122810\env.py | 1821 bytes
+backups\step5c_20261219_123258\config.py | 627 bytes
+backups\step5c_20261219_123413\config.py | 968 bytes
+backups\step5e1_20261219_123716\uploads.py | 1494 bytes
+backups\step5e_20261219_123641\main.py | 544 bytes
+backups\step7b_20261219_130628\test_upload.py | 5337 bytes
+backups\step7b_20261219_130628\test_upload_api.py | 4655 bytes
+backups\step7b_20261219_130628\upload.py | 4923 bytes
+backups\step7e_20261219_131221\main.py | 658 bytes
+backups\step7f_20261219_131450\conversion_registry.py | 6977 bytes
+backups\step7f_20261219_131450\test_conversion_registry.py | 2602 bytes
+backups\step7f_20261219_131450\upload.py | 5802 bytes
+backups\step7f_fix_20261219_131537\upload.py | 6239 bytes
+backups\step8c_capabilities_20261219_131942\main.py | 769 bytes
+backups\step9b_source_integrity_20261219_140938\conversion_worker.py | 5256 bytes
+backups\step9b_source_integrity_20261219_140938\test_conversion_worker.py | 5243 bytes
+backups\step9c_atomic_output_20261219_141110\media_ffmpeg.py | 6777 bytes
+backups\step9c_atomic_output_20261219_141110\test_media_ffmpeg.py | 2734 bytes
+backups\step9d_phase6c_prepatch_20261219_142526\conversion_worker.py | 11654 bytes
+backups\step9d_phase6c_tests_20261219_142736\test_conversion_worker.py | 7087 bytes
+backups\step9d_phase6d_prepatch_20261219_142958\conversion_worker.py | 12173 bytes
+backups\step9d_phase6d_prepatch_20261219_142958\main.py | 891 bytes
+backups\step9d_phase6d_prepatch_20261219_142958\test_conversion_worker.py | 12086 bytes
+backups\step9d_phase6d_prepatch_20261219_142958\test_worker_lease_recovery.py | 4353 bytes
+backups\step9d_phase6d_prepatch_20261219_142958\worker_lease.py | 1910 bytes
+backups\step9d_phase6_source_20261219_142239\backend\alembic\versions\9d4a7c2e6b11_add_worker_lease_recovery.py | 2114 bytes
+backups\step9d_phase6_source_20261219_142239\backend\app\api\routes\jobs.py | 4510 bytes
+backups\step9d_phase6_source_20261219_142239\backend\app\db\session.py | 1840 bytes
+backups\step9d_phase6_source_20261219_142239\backend\app\models\conversion_job.py | 3031 bytes
+backups\step9d_phase6_source_20261219_142239\backend\app\services\conversion_worker.py | 6425 bytes
+backups\step9d_phase6_source_20261219_142239\backend\tests\test_conversion_worker.py | 7087 bytes
+backups\step9d_recovery_20261219_141917\backend\alembic\env.py | 1792 bytes
+backups\step9d_recovery_20261219_141917\backend\alembic\versions\3b9fdde8e3a7_create_conversion_job_and_file_asset_.py | 4191 bytes
+backups\step9d_recovery_20261219_141917\backend\app\main.py | 891 bytes
+backups\step9d_recovery_20261219_141917\backend\app\api\routes\jobs.py | 4510 bytes
+backups\step9d_recovery_20261219_141917\backend\app\db\session.py | 1840 bytes
+backups\step9d_recovery_20261219_141917\backend\app\models\conversion_job.py | 2229 bytes
+backups\step9d_recovery_20261219_141917\backend\app\services\conversion_worker.py | 6425 bytes
+backups\step9d_recovery_20261219_141917\backend\tests\test_conversion_worker.py | 7087 bytes
+backups\step9f_prepatch_20261222_124739\backend\app\config.py | 1231 bytes
+backups\step9f_prepatch_20261222_124739\backend\app\main.py | 1447 bytes
+backups\step9g_concurrency_test_fix_20261222_125751\test_upload_api.py | 9031 bytes
+backups\step9g_http_integration_20261222_125547\test_upload_api.py | 6286 bytes
+backups\step9g_prepatch_20261222_125202\backend\app\config.py | 1362 bytes
+backups\step9g_prepatch_20261222_125202\backend\app\api\routes\uploads.py | 1522 bytes
+backups\step9g_prepatch_20261222_125202\backend\app\middleware\request_size.py | 3218 bytes
+backups\step9g_prepatch_20261222_125202\backend\app\services\storage.py | 4035 bytes
+backups\step9g_prepatch_20261222_125202\backend\app\services\upload.py | 6405 bytes
+backups\step9g_prepatch_20261222_125202\backend\tests\test_request_size_limit.py | 3289 bytes
+backups\step9g_prepatch_20261222_125202\backend\tests\test_storage.py | 2331 bytes
+backups\step9g_prepatch_20261222_125202\backend\tests\test_upload.py | 6011 bytes
+backups\step9g_ruff_fix_20261222_125311\storage.py | 5369 bytes
+backups\step9g_ruff_fix_20261222_125311\test_storage.py | 4071 bytes
+data\storage\jobs\51d72f7a-8e3e-4a03-b6dd-e95a3d70f558\e053217b-e387-4c6d-a951-34b61bfdb5fe.txt | 2171 bytes
+data\storage\jobs\b372e801-2833-4f29-b8b8-4457e0b4490c\7cc6b49e-4c7a-4494-a382-f3a054152ee6.txt | 2171 bytes
+
+========== PYTHON VERSION ==========
+Python 3.12.10
+
+========== DEPENDENCY HEALTH ==========
+No broken requirements found.
+
+========== RUFF VERSION ==========
+ruff 0.17.8
+
+========== RUFF CHECK ==========
+All checks passed!
+
+========== COMPILE CHECK ==========
+
+========== TEST COLLECTION ==========
+backend/tests/test_app_lifespan_recovery.py::test_startup_recovers_expired_jobs_and_preserves_active_leases
+backend/tests/test_app_lifespan_recovery.py::test_startup_recovery_failure_rolls_back_and_closes_session
+backend/tests/test_conversion_capabilities_api.py::test_conversion_capabilities_endpoint
+backend/tests/test_conversion_capabilities_api.py::test_capabilities_do_not_claim_unimplemented_routes
+backend/tests/test_conversion_capabilities_api.py::test_capabilities_endpoint_is_read_only
+backend/tests/test_conversion_registry.py::test_registry_contains_all_eight_categories
+backend/tests/test_conversion_registry.py::test_registry_contains_expected_formats
+backend/tests/test_conversion_registry.py::test_unknown_format_is_not_recognized
+backend/tests/test_conversion_registry.py::test_invalid_format_values_are_rejected
+backend/tests/test_conversion_registry.py::test_no_conversion_route_is_claimed_ready_without_adapter
+backend/tests/test_conversion_registry.py::test_route_lookup_returns_none_for_unimplemented_route
+backend/tests/test_conversion_registry.py::test_engine_availability_uses_executable_detection
+backend/tests/test_conversion_registry.py::test_registry_snapshot_is_serializable
+backend/tests/test_conversion_worker.py::test_worker_completes_real_wav_to_mp3_job
+backend/tests/test_conversion_worker.py::test_worker_rejects_duplicate_processing
+backend/tests/test_conversion_worker.py::test_worker_marks_invalid_audio_as_failed
+backend/tests/test_conversion_worker.py::test_worker_rejects_source_size_mismatch
+backend/tests/test_conversion_worker.py::test_worker_rejects_source_hash_mismatch
+backend/tests/test_conversion_worker.py::test_worker_rejects_unsupported_conversion
+backend/tests/test_conversion_worker.py::test_successful_job_increments_attempt_and_clears_lease
+backend/tests/test_conversion_worker.py::test_post_commit_reload_failure_preserves_completed_output
+backend/tests/test_conversion_worker.py::test_heartbeat_renews_only_owned_active_lease
+backend/tests/test_conversion_worker.py::test_heartbeat_cannot_renew_another_workers_lease
+backend/tests/test_conversion_worker.py::test_stale_worker_cannot_publish_after_lease_recovery
+backend/tests/test_database.py::test_database_engine_executes_sql
+backend/tests/test_docx_conversion.py::test_docx_adapter_extracts_paragraphs_and_tables
+backend/tests/test_docx_conversion.py::test_docx_adapter_rejects_malformed_package
+backend/tests/test_docx_conversion.py::test_docx_adapter_rejects_zip_without_office_document
+backend/tests/test_docx_conversion.py::test_docx_adapter_rejects_wrong_extensions
+backend/tests/test_docx_conversion.py::test_docx_adapter_never_overwrites_existing_output
+backend/tests/test_docx_conversion.py::test_docx_adapter_rejects_empty_document
+backend/tests/test_docx_conversion.py::test_docx_worker_completes_real_docx_to_txt_job
+backend/tests/test_docx_conversion.py::test_docx_worker_records_invalid_document_failure
+backend/tests/test_docx_conversion.py::test_docx_upload_process_and_download_end_to_end
+backend/tests/test_docx_conversion.py::test_docx_upload_rejects_fake_office_package
+backend/tests/test_docx_conversion.py::test_txt_adapter_creates_verified_docx_and_preserves_lines
+backend/tests/test_docx_conversion.py::test_txt_adapter_rejects_invalid_utf8
+backend/tests/test_docx_conversion.py::test_txt_adapter_rejects_empty_or_whitespace_input
+backend/tests/test_docx_conversion.py::test_txt_adapter_never_overwrites_existing_docx
+backend/tests/test_docx_conversion.py::test_txt_adapter_rejects_oversized_input
+backend/tests/test_docx_conversion.py::test_txt_upload_process_and_download_end_to_end
+backend/tests/test_docx_conversion.py::test_txt_upload_process_rejects_invalid_utf8
+backend/tests/test_excel_conversion_api.py::test_csv_to_xlsx_upload_process_download_end_to_end
+backend/tests/test_excel_conversion_api.py::test_xlsx_to_csv_upload_process_download_end_to_end
+backend/tests/test_excel_worker.py::test_worker_completes_csv_to_xlsx
+backend/tests/test_excel_worker.py::test_worker_completes_xlsx_to_csv
+backend/tests/test_excel_worker.py::test_worker_marks_invalid_xlsx_as_conversion_failed
+backend/tests/test_health.py::test_root_endpoint
+backend/tests/test_health.py::test_health_endpoint
+backend/tests/test_health.py::test_openapi_documentation_available
+backend/tests/test_health_database.py::test_database_health_endpoint_success
+backend/tests/test_health_database.py::test_database_health_endpoint_failure
+backend/tests/test_health_database.py::test_existing_service_health_endpoint
+backend/tests/test_image_conversion_worker.py::test_worker_completes_png_to_webp
+backend/tests/test_image_conversion_worker.py::test_worker_records_image_conversion_failure
+backend/tests/test_jobs_api.py::test_job_status_endpoint_returns_queued_job
+backend/tests/test_jobs_api.py::test_process_endpoint_converts_and_registers_output
+backend/tests/test_jobs_api.py::test_download_endpoint_returns_real_mp3
+backend/tests/test_jobs_api.py::test_download_rejected_before_conversion
+backend/tests/test_jobs_api.py::test_processing_same_job_twice_returns_conflict
+backend/tests/test_jobs_api.py::test_unknown_job_returns_404
+backend/tests/test_jobs_api.py::test_job_history_returns_paginated_real_jobs
+backend/tests/test_jobs_api.py::test_job_history_empty_database_returns_empty_page
+backend/tests/test_jobs_api.py::test_job_history_rejects_invalid_pagination[limit=0]
+backend/tests/test_jobs_api.py::test_job_history_rejects_invalid_pagination[limit=101]
+backend/tests/test_jobs_api.py::test_job_history_rejects_invalid_pagination[offset=-1]
+backend/tests/test_libreoffice_conversion.py::test_libreoffice_adapter_performs_real_docx_to_pdf
+backend/tests/test_libreoffice_conversion.py::test_libreoffice_adapter_never_overwrites_existing_output
+backend/tests/test_libreoffice_conversion.py::test_worker_completes_real_docx_to_pdf_job
+backend/tests/test_libreoffice_conversion.py::test_libreoffice_upload_process_download_end_to_end
+backend/tests/test_media_excel.py::test_csv_to_xlsx_preserves_leading_zeros_and_text
+backend/tests/test_media_excel.py::test_xlsx_to_csv_round_trip_and_formula_protection
+backend/tests/test_media_excel.py::test_csv_delimiter_detection_supports_semicolon
+backend/tests/test_media_excel.py::test_xlsx_to_csv_rejects_multiple_sheets
+backend/tests/test_media_excel.py::test_validate_xlsx_rejects_non_zip_file
+backend/tests/test_media_excel.py::test_validate_xlsx_rejects_zip_path_traversal
+backend/tests/test_media_excel.py::test_csv_to_xlsx_never_overwrites_destination
+backend/tests/test_media_excel.py::test_xlsx_to_csv_never_overwrites_destination
+backend/tests/test_media_excel.py::test_csv_to_xlsx_rejects_invalid_utf8
+backend/tests/test_media_excel.py::test_csv_to_xlsx_rejects_empty_file
+backend/tests/test_media_excel.py::test_validate_xlsx_rejects_windows_drive_path
+backend/tests/test_media_excel.py::test_safe_csv_value_neutralizes_formula_prefixes_and_controls[=1+1]
+backend/tests/test_media_excel.py::test_safe_csv_value_neutralizes_formula_prefixes_and_controls[+SUM(A1:A2)]
+backend/tests/test_media_excel.py::test_safe_csv_value_neutralizes_formula_prefixes_and_controls[-1+2]
+backend/tests/test_media_excel.py::test_safe_csv_value_neutralizes_formula_prefixes_and_controls[@SUM(A1:A2)]
+backend/tests/test_media_excel.py::test_safe_csv_value_neutralizes_formula_prefixes_and_controls[ =1+1]
+backend/tests/test_media_excel.py::test_safe_csv_value_neutralizes_formula_prefixes_and_controls[\t=1+1]
+backend/tests/test_media_excel.py::test_safe_csv_value_neutralizes_formula_prefixes_and_controls[\r=1+1]
+backend/tests/test_media_excel.py::test_safe_csv_value_neutralizes_formula_prefixes_and_controls[\n=1+1]
+backend/tests/test_media_excel.py::test_safe_csv_value_neutralizes_formula_prefixes_and_controls[\tplain text]
+backend/tests/test_media_excel.py::test_safe_csv_value_preserves_ordinary_text
+backend/tests/test_media_excel.py::test_validate_xlsx_rejects_duplicate_members
+backend/tests/test_media_excel.py::test_validate_xlsx_rejects_encrypted_member
+backend/tests/test_media_excel.py::test_validate_xlsx_rejects_corrupt_crc
+backend/tests/test_media_excel.py::test_validate_xlsx_rejects_excessive_member_count
+backend/tests/test_media_excel.py::test_validate_xlsx_rejects_excessive_uncompressed_size
+backend/tests/test_media_excel.py::test_validate_xlsx_rejects_excessive_compression_ratio
+backend/tests/test_media_excel.py::test_validate_xlsx_rejects_excessive_file_size
+backend/tests/test_media_ffmpeg.py::test_real_wav_to_mp3_conversion
+backend/tests/test_media_ffmpeg.py::test_rejects_invalid_wav_content
+backend/tests/test_media_ffmpeg.py::test_rejects_wrong_output_extension
+backend/tests/test_media_ffmpeg.py::test_does_not_overwrite_existing_output
+backend/tests/test_media_ffmpeg.py::test_rejects_missing_input
+backend/tests/test_media_ffmpeg.py::test_rejects_missing_engine
+backend/tests/test_media_ffmpeg.py::test_ffprobe_timeout_is_reported
+backend/tests/test_media_ffmpeg.py::test_ffmpeg_timeout_cleans_temporary_output
+backend/tests/test_media_ffmpeg.py::test_rejects_out_of_range_resource_limits
+backend/tests/test_media_image.py::test_png_to_webp_creates_verified_output
+backend/tests/test_media_image.py::test_transparent_png_to_jpeg_composites_on_white
+backend/tests/test_media_image.py::test_extension_content_mismatch_is_rejected
+backend/tests/test_media_image.py::test_corrupt_image_is_rejected
+backend/tests/test_media_image.py::test_animated_gif_is_rejected
+backend/tests/test_media_image.py::test_existing_output_is_never_overwritten
+backend/tests/test_media_image.py::test_missing_source_is_rejected
+backend/tests/test_media_image.py::test_pixel_limit_is_enforced
+backend/tests/test_media_image.py::test_successful_conversion_leaves_no_temporary_files
+backend/tests/test_media_pptx.py::test_valid_minimal_pptx_package_passes
+backend/tests/test_media_pptx.py::test_missing_presentation_file_is_rejected
+backend/tests/test_media_pptx.py::test_non_zip_file_is_rejected
+backend/tests/test_media_pptx.py::test_empty_file_is_rejected
+backend/tests/test_media_pptx.py::test_unsafe_traversal_path_is_rejected
+backend/tests/test_media_pptx.py::test_absolute_path_is_rejected
+backend/tests/test_media_pptx.py::test_duplicate_package_member_is_rejected
+backend/tests/test_media_pptx.py::test_member_count_limit_is_enforced
+backend/tests/test_media_pptx.py::test_uncompressed_size_limit_is_enforced
+backend/tests/test_media_pptx.py::test_compression_ratio_limit_is_enforced
+backend/tests/test_media_pptx.py::test_missing_source_is_rejected
+backend/tests/test_models.py::test_conversion_job_and_file_assets
+backend/tests/test_models.py::test_conversion_job_rejects_invalid_status
+backend/tests/test_models.py::test_models_register_expected_tables
+backend/tests/test_pdf_compress.py::test_compression_returns_valid_pdf_and_preserves_pages
+backend/tests/test_pdf_compress.py::test_output_is_not_overwritten
+backend/tests/test_pdf_compress.py::test_rejects_invalid_pdf
+backend/tests/test_pdf_compress.py::test_rejects_non_pdf_extension
+backend/tests/test_pdf_compress.py::test_rejects_oversized_input
+backend/tests/test_pdf_compress.py::test_rejects_page_limit
+backend/tests/test_pdf_compress.py::test_rejects_encrypted_pdf
+backend/tests/test_pdf_compress.py::test_no_temporary_files_left_after_success
+backend/tests/test_pdf_conversion.py::test_pdf_adapter_extracts_real_embedded_text
+backend/tests/test_pdf_conversion.py::test_pdf_adapter_rejects_malformed_pdf
+backend/tests/test_pdf_conversion.py::test_pdf_adapter_rejects_encrypted_pdf
+backend/tests/test_pdf_conversion.py::test_pdf_adapter_rejects_pdf_without_extractable_text
+backend/tests/test_pdf_conversion.py::test_pdf_adapter_enforces_page_limit
+backend/tests/test_pdf_conversion.py::test_pdf_adapter_never_overwrites_existing_output
+backend/tests/test_pdf_conversion.py::test_pdf_worker_completes_real_pdf_to_txt_job
+backend/tests/test_pdf_conversion.py::test_pdf_worker_records_conversion_failure_without_output
+backend/tests/test_pdf_conversion.py::test_pdf_upload_process_and_download_end_to_end
+backend/tests/test_pdf_conversion.py::test_pdf_upload_rejects_invalid_pdf_signature
+backend/tests/test_pdf_merge.py::test_merge_preserves_input_order_and_page_dimensions
+backend/tests/test_pdf_merge.py::test_merge_rejects_fewer_than_two_files
+backend/tests/test_pdf_merge.py::test_merge_rejects_encrypted_pdf
+backend/tests/test_pdf_merge.py::test_merge_rejects_malformed_pdf
+backend/tests/test_pdf_merge.py::test_merge_rejects_page_limit_and_cleans_temporary_file
+backend/tests/test_pdf_merge.py::test_merge_never_overwrites_existing_output
+backend/tests/test_pdf_merge.py::test_merge_rejects_duplicate_input_paths
+backend/tests/test_pdf_merge.py::test_merge_rejects_excessive_file_count
+backend/tests/test_pdf_merge_api.py::test_merge_two_pdfs_returns_valid_download
+backend/tests/test_pdf_merge_api.py::test_merge_rejects_invalid_pdf_content
+backend/tests/test_pdf_merge_api.py::test_merge_rejects_non_pdf_extension
+backend/tests/test_pdf_merge_api.py::test_merge_rejects_invalid_file_count[0]
+backend/tests/test_pdf_merge_api.py::test_merge_rejects_invalid_file_count[1]
+backend/tests/test_pdf_merge_api.py::test_merge_rejects_invalid_file_count[21]
+backend/tests/test_pdf_merge_api.py::test_merge_rejects_empty_pdf
+backend/tests/test_pdf_merge_api.py::test_merge_enforces_combined_input_size_limit
+backend/tests/test_pdf_merge_api.py::test_merge_cleans_temporary_directory_after_download
+backend/tests/test_pdf_split.py::test_extract_pages_preserves_requested_order
+backend/tests/test_pdf_split.py::test_extract_rejects_invalid_page_selections[page_numbers0]
+backend/tests/test_pdf_split.py::test_extract_rejects_invalid_page_selections[page_numbers1]
+backend/tests/test_pdf_split.py::test_extract_rejects_invalid_page_selections[page_numbers2]
+backend/tests/test_pdf_split.py::test_extract_rejects_invalid_page_selections[page_numbers3]
+backend/tests/test_pdf_split.py::test_extract_rejects_invalid_page_selections[page_numbers4]
+backend/tests/test_pdf_split.py::test_extract_rejects_invalid_page_selections[page_numbers5]
+backend/tests/test_pdf_split.py::test_extract_rejects_invalid_page_selections[page_numbers6]
+backend/tests/test_pdf_split.py::test_extract_rejects_invalid_page_selections[None]
+backend/tests/test_pdf_split.py::test_extract_rejects_existing_output_without_overwriting
+backend/tests/test_pdf_split.py::test_extract_rejects_same_source_and_destination
+backend/tests/test_pdf_split.py::test_extract_rejects_encrypted_pdf
+backend/tests/test_pdf_split.py::test_extract_rejects_malformed_pdf
+backend/tests/test_pdf_split.py::test_extract_enforces_page_limit
+backend/tests/test_pdf_split.py::test_extract_rejects_oversized_input
+backend/tests/test_pdf_split.py::test_split_ranges_creates_correct_files
+backend/tests/test_pdf_split.py::test_split_ranges_rejects_invalid_ranges[ranges0]
+backend/tests/test_pdf_split.py::test_split_ranges_rejects_invalid_ranges[ranges1]
+backend/tests/test_pdf_split.py::test_split_ranges_rejects_invalid_ranges[ranges2]
+backend/tests/test_pdf_split.py::test_split_ranges_rejects_invalid_ranges[ranges3]
+backend/tests/test_pdf_split.py::test_split_ranges_rejects_invalid_ranges[ranges4]
+backend/tests/test_pdf_split.py::test_split_ranges_rejects_invalid_ranges[ranges5]
+backend/tests/test_pdf_split.py::test_split_ranges_rejects_invalid_ranges[ranges6]
+backend/tests/test_pdf_split.py::test_split_ranges_rejects_invalid_ranges[ranges7]
+backend/tests/test_pdf_split.py::test_split_ranges_rejects_invalid_ranges[None]
+backend/tests/test_pdf_split.py::test_split_ranges_rejects_existing_output_without_overwriting
+backend/tests/test_pdf_split.py::test_split_ranges_rolls_back_when_later_output_fails
+backend/tests/test_pdf_split.py::test_split_every_page_creates_verified_zip
+backend/tests/test_pdf_split.py::test_split_every_page_rejects_existing_zip_without_overwriting
+backend/tests/test_pdf_split.py::test_split_every_page_rejects_invalid_extension
+backend/tests/test_pdf_split.py::test_split_every_page_rejects_encrypted_pdf
+backend/tests/test_pdf_split.py::test_extract_rejects_dangling_symlink_destination
+backend/tests/test_pdf_split.py::test_split_ranges_rolls_back_on_unexpected_exception
+backend/tests/test_pdf_split.py::test_split_zip_cleans_temporary_file_after_publish_failure
+backend/tests/test_pdf_split_api.py::test_extract_selected_pages_returns_pdf_in_requested_order
+backend/tests/test_pdf_split_api.py::test_extract_rejects_invalid_page_selection[]
+backend/tests/test_pdf_split_api.py::test_extract_rejects_invalid_page_selection[1,,2]
+backend/tests/test_pdf_split_api.py::test_extract_rejects_invalid_page_selection[0]
+backend/tests/test_pdf_split_api.py::test_extract_rejects_invalid_page_selection[1-2]
+backend/tests/test_pdf_split_api.py::test_extract_rejects_invalid_page_selection[1,1]
+backend/tests/test_pdf_split_api.py::test_extract_rejects_invalid_page_selection[abc]
+backend/tests/test_pdf_split_api.py::test_extract_rejects_non_pdf_extension
+backend/tests/test_pdf_split_api.py::test_extract_rejects_invalid_pdf_content
+backend/tests/test_pdf_split_api.py::test_extract_enforces_upload_limit
+backend/tests/test_pdf_split_api.py::test_split_ranges_returns_individual_pdfs_in_zip
+backend/tests/test_pdf_split_api.py::test_split_ranges_rejects_invalid_ranges[]
+backend/tests/test_pdf_split_api.py::test_split_ranges_rejects_invalid_ranges[1]
+backend/tests/test_pdf_split_api.py::test_split_ranges_rejects_invalid_ranges[0-2]
+backend/tests/test_pdf_split_api.py::test_split_ranges_rejects_invalid_ranges[3-2]
+backend/tests/test_pdf_split_api.py::test_split_ranges_rejects_invalid_ranges[1-2,2-3]
+backend/tests/test_pdf_split_api.py::test_split_ranges_rejects_invalid_ranges[a-b]
+backend/tests/test_pdf_split_api.py::test_split_every_page_returns_one_pdf_per_page
+backend/tests/test_pdf_split_api.py::test_every_page_rejects_invalid_pdf
+backend/tests/test_pdf_split_api.py::test_split_endpoints_are_registered_in_openapi
+backend/tests/test_pptx_conversion_api.py::test_pptx_upload_process_and_pdf_download_end_to_end
+backend/tests/test_pptx_conversion_api.py::test_pptx_upload_rejects_fake_office_package
+backend/tests/test_request_size_limit.py::test_rejects_oversized_content_length_before_app
+backend/tests/test_request_size_limit.py::test_rejects_chunked_body_when_limit_is_exceeded
+backend/tests/test_request_size_limit.py::test_allows_request_within_limit
+backend/tests/test_request_size_limit.py::test_does_not_apply_to_other_paths
+backend/tests/test_request_size_limit.py::test_rejects_upload_when_concurrency_limit_is_reached
+backend/tests/test_sqlite_foreign_keys.py::test_sqlite_foreign_keys_and_cascade_delete
+backend/tests/test_storage.py::test_storage_root_creation
+backend/tests/test_storage.py::test_job_directory_creation
+backend/tests/test_storage.py::test_storage_key_generation_and_resolution
+backend/tests/test_storage.py::test_unsafe_storage_keys_are_rejected[../outside.txt]
+backend/tests/test_storage.py::test_unsafe_storage_keys_are_rejected[/absolute/path.txt]
+backend/tests/test_storage.py::test_unsafe_storage_keys_are_rejected[jobs\\outside\\file.txt]
+backend/tests/test_storage.py::test_unsafe_storage_keys_are_rejected[jobs/../outside.txt]
+backend/tests/test_storage.py::test_unsafe_storage_keys_are_rejected[jobs/not-a-uuid/file.txt]
+backend/tests/test_storage.py::test_unsafe_storage_keys_are_rejected[jobs/00000000-0000-0000-0000-000000000000/../../outside.txt]
+backend/tests/test_storage.py::test_unsafe_storage_keys_are_rejected[]
+backend/tests/test_storage.py::test_unsafe_storage_keys_are_rejected[jobs/00000000-0000-0000-0000-000000000000/00000000-0000-0000-0000-000000000001.exe/extra]
+backend/tests/test_storage.py::test_unsafe_extensions_are_rejected[]
+backend/tests/test_storage.py::test_unsafe_extensions_are_rejected[../txt]
+backend/tests/test_storage.py::test_unsafe_extensions_are_rejected[png/../../outside]
+backend/tests/test_storage.py::test_unsafe_extensions_are_rejected[verylongextension123]
+backend/tests/test_storage.py::test_unsafe_extensions_are_rejected[png.exe]
+backend/tests/test_storage.py::test_invalid_job_identifier_is_rejected
+backend/tests/test_storage.py::test_storage_available_when_reserve_can_be_preserved
+backend/tests/test_storage.py::test_storage_rejects_when_reserve_would_be_breached
+backend/tests/test_storage.py::test_storage_rejects_disk_usage_failure
+backend/tests/test_upload.py::test_successful_upload_persists_file_and_database_records
+backend/tests/test_upload.py::test_original_path_is_not_used_as_storage_path
+backend/tests/test_upload.py::test_upload_hash_matches_saved_content
+backend/tests/test_upload.py::test_oversized_upload_is_rejected_and_cleaned
+backend/tests/test_upload.py::test_empty_upload_is_rejected_and_cleaned
+backend/tests/test_upload.py::test_invalid_filenames_are_rejected[None]
+backend/tests/test_upload.py::test_invalid_filenames_are_rejected[]
+backend/tests/test_upload.py::test_invalid_filenames_are_rejected[no_extension]
+backend/tests/test_upload.py::test_invalid_filenames_are_rejected[.hidden]
+backend/tests/test_upload.py::test_invalid_filenames_are_rejected[invalid.exe/../../]
+backend/tests/test_upload.py::test_invalid_target_formats_are_rejected[]
+backend/tests/test_upload.py::test_invalid_target_formats_are_rejected[../webp]
+backend/tests/test_upload.py::test_invalid_target_formats_are_rejected[webp/png]
+backend/tests/test_upload.py::test_invalid_target_formats_are_rejected[format.with.dots]
+backend/tests/test_upload.py::test_invalid_target_formats_are_rejected[verylongformat123456]
+backend/tests/test_upload.py::test_upload_rejects_unregistered_conversion
+backend/tests/test_upload.py::test_upload_cleans_partial_file_if_storage_reserve_is_breached
+backend/tests/test_upload_api.py::test_upload_endpoint_creates_job
+backend/tests/test_upload_api.py::test_upload_endpoint_rejects_missing_file
+backend/tests/test_upload_api.py::test_upload_endpoint_rejects_missing_target_format
+backend/tests/test_upload_api.py::test_upload_endpoint_rejects_invalid_target_format
+backend/tests/test_upload_api.py::test_upload_endpoint_returns_413_for_oversized_file
+backend/tests/test_upload_api.py::test_upload_endpoint_rejects_unknown_target_format
+backend/tests/test_upload_api.py::test_upload_endpoint_rejects_unimplemented_conversion
+backend/tests/test_upload_api.py::test_upload_endpoint_rejects_unknown_source_format
+backend/tests/test_upload_api.py::test_upload_endpoint_returns_507_when_storage_is_insufficient
+backend/tests/test_upload_api.py::test_upload_endpoint_rejects_concurrent_request_with_429
+backend/tests/test_upload_api.py::test_csv_upload_accepts_valid_utf8
+backend/tests/test_upload_api.py::test_xlsx_upload_accepts_valid_workbook
+backend/tests/test_upload_api.py::test_csv_upload_rejects_invalid_utf8
+backend/tests/test_upload_api.py::test_xlsx_upload_rejects_invalid_package
+backend/tests/test_wav_to_mp3_e2e.py::test_complete_wav_upload_conversion_and_download
+backend/tests/test_wav_to_mp3_e2e.py::test_fake_wav_content_is_rejected
+backend/tests/test_worker_lease_recovery.py::test_recovery_marks_expired_owned_job_failed
+backend/tests/test_worker_lease_recovery.py::test_recovery_does_not_touch_active_lease
+backend/tests/test_worker_lease_recovery.py::test_recovery_does_not_touch_legacy_null_lease
+backend/tests/test_worker_lease_recovery.py::test_recovery_does_not_touch_null_ownership_token
+backend/tests/test_worker_lease_recovery.py::test_recovery_is_idempotent
+backend/tests/test_worker_lease_recovery.py::test_recovery_respects_limit
+backend/tests/test_worker_lease_recovery.py::test_recovery_rejects_invalid_arguments
+
+============================== warnings summary ===============================
+.venv\Lib\site-packages\fastapi\testclient.py:1
+  E:\Advanced-Converter\.venv\Lib\site-packages\fastapi\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+287 tests collected in 3.72s

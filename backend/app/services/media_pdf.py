@@ -165,9 +165,10 @@ class PDFDocxAdapter:
         from uuid import uuid4
 
         from docx import Document
+
         from app.services.media_docx import (
-            DOCXConversionError,
             DOCX_MEDIA_TYPE,
+            DOCXConversionError,
             validate_docx_file,
         )
 
@@ -175,7 +176,9 @@ class PDFDocxAdapter:
         output_path = Path(output_path)
 
         if not source_path.exists() or not source_path.is_file():
-            raise PDFConversionError("The source PDF does not exist or is not a regular file.")
+            raise PDFConversionError(
+                "The source PDF does not exist or is not a regular file."
+            )
         if source_path.suffix.lower() != ".pdf":
             raise PDFConversionError("The source file must have a .pdf extension.")
         if output_path.suffix.lower() != ".docx":
@@ -185,21 +188,27 @@ class PDFDocxAdapter:
         if not output_path.parent.is_dir():
             raise PDFConversionError("The output directory does not exist.")
         if output_path.exists():
-            raise PDFConversionError("The output file already exists; overwriting is not allowed.")
+            raise PDFConversionError(
+                "The output file already exists; overwriting is not allowed."
+            )
 
         try:
             if source_path.stat().st_size <= 0:
                 raise PDFConversionError("The source PDF is empty.")
             with source_path.open("rb") as handle:
                 if b"%PDF-" not in handle.read(1024):
-                    raise PDFConversionError("The source file does not have a valid PDF header.")
+                    raise PDFConversionError(
+                        "The source file does not have a valid PDF header."
+                    )
 
             reader = PdfReader(str(source_path), strict=True)
             if reader.is_encrypted:
                 try:
                     unlocked = reader.decrypt("")
                 except Exception as exc:
-                    raise PDFConversionError("Encrypted PDFs are not supported.") from exc
+                    raise PDFConversionError(
+                        "Encrypted PDFs are not supported."
+                    ) from exc
                 if not unlocked:
                     raise PDFConversionError("Encrypted PDFs are not supported.")
 
@@ -222,7 +231,9 @@ class PDFDocxAdapter:
                     ) from exc
                 total_characters += len(page_text)
                 if total_characters > 20_000_000:
-                    raise PDFConversionError("The extracted PDF text exceeds the conversion limit.")
+                    raise PDFConversionError(
+                        "The extracted PDF text exceeds the conversion limit."
+                    )
                 extracted_pages.append(page_text)
 
             if not any(text.strip() for text in extracted_pages):
@@ -242,7 +253,9 @@ class PDFDocxAdapter:
                         document.add_paragraph(cleaned)
 
             if not any(paragraph.text.strip() for paragraph in document.paragraphs):
-                raise PDFConversionError("No editable text could be created from this PDF.")
+                raise PDFConversionError(
+                    "No editable text could be created from this PDF."
+                )
 
             temporary_path = output_path.with_name(
                 f".{output_path.stem}.{uuid4().hex}.tmp.docx"
@@ -273,7 +286,9 @@ class PDFDocxAdapter:
                 verified = Document(str(temporary_path))
                 generated_text = "\n".join(p.text for p in verified.paragraphs)
                 if not generated_text.strip():
-                    raise PDFConversionError("The generated DOCX contains no editable text.")
+                    raise PDFConversionError(
+                        "The generated DOCX contains no editable text."
+                    )
 
                 output_size = temporary_path.stat().st_size
                 if output_size <= 0:

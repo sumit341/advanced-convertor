@@ -14,7 +14,7 @@ def test_conversion_capabilities_endpoint():
     payload = response.json()
 
     assert payload["format_count"] == 46
-    assert payload["route_count"] == 64
+    assert payload["route_count"] == 65
     assert len(payload["categories"]) == 8
     assert len(payload["engines"]) == 11
 
@@ -26,6 +26,7 @@ def test_conversion_capabilities_endpoint():
         {
             ("wav", "mp3"),
             ("pdf", "txt"),
+            ("pdf", "docx"),
             ("docx", "txt"),
             ("txt", "docx"),
             ("docx", "pdf"),
